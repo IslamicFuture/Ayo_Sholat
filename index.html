@@ -201,16 +201,19 @@
           </p>
         </div>
 
-        <div class="card card-fitur">
+        <!-- EDITED: Let's Discussion - sekarang bisa diklik ke Google Form -->
+        <a href="https://forms.gle/aNUfbZR8rAwT1SsE7" target="_blank" class="card card-fitur card-fitur-link">
           <div class="card-icon-large">💬</div>
           <h3>Let's Discussion</h3>
           <p>
             Forum diskusi dan kolom komentar yang memungkinkan siswa bertanya, berdiskusi,
             dan berbagi pendapat terkait materi pembelajaran.
           </p>
-        </div>
+          <span class="card-fitur-cta">Buka Diskusi →</span>
+        </a>
 
-        <div class="card card-fitur">
+        <!-- EDITED: Suggestion & Feedback - sekarang bisa diklik ke Google Form -->
+        <a href="https://forms.gle/BByndJT7RZAymSJcA" target="_blank" class="card card-fitur card-fitur-link">
           <div class="card-icon-large">💡</div>
           <h3>Suggestion &amp; Feedback</h3>
           <p>
@@ -218,7 +221,8 @@
             pengembangan aplikasi, pelaporan bug, serta penilaian terhadap materi
             pembelajaran.
           </p>
-        </div>
+          <span class="card-fitur-cta">Beri Masukan →</span>
+        </a>
 
       </div>
     </div>
@@ -327,6 +331,30 @@
       </div>
     </div>
   </footer>
+
+  <!-- Tambahan CSS untuk card yang bisa diklik -->
+  <style>
+    .card-fitur-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card-fitur-link:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+      text-decoration: none;
+      color: inherit;
+    }
+    .card-fitur-cta {
+      display: inline-block;
+      margin-top: 12px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #4f8ef7;
+    }
+  </style>
 
   <!-- Hubungkan ke JavaScript -->
   <script src="script.js"></script>
